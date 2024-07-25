@@ -3,7 +3,7 @@
 1. **Aufgabenverwaltung**
     - Erstellen von Aufgaben mit Titel, Beschreibung und Fälligkeitsdatum✔
     - Bearbeiten bestehender Aufgaben✔
-    - Löschen von Aufgaben✔
+    - Löschen von Aufgaben (gedrückt halten)✔
     - Markieren von Aufgaben als erledigt✔
 
 2. **Datenbankintegration**
@@ -24,6 +24,7 @@
 - Aufgaben können eine Uhrzeit haben✔
 - Datenbank kann als CSV-Datei importiert und exportiert werden✔
 - App kann komplett zurückgesetzt werden✔
+- App unterstützt Deutsch und Englisch als Sprache✔
 - Prioritäten und Kategorien❌
 - Möglichkeit, Aufgaben nach Priorität und Kategorie zu sortieren❌
 - Integration von Benachrichtigungen für fällige Aufgaben✔
