@@ -15,3 +15,6 @@ Willkommen im SecondBrain Wiki!
 | ![Beispielaufgabe](https://raw.githubusercontent.com/SecondBrainPlanner/SecondBrain/main/.github/screenshots/exampletask.png) | ![Filter Bildschirm](https://raw.githubusercontent.com/SecondBrainPlanner/SecondBrain/main/.github/screenshots/filterscreen.png) | ![Einstellungen Bildschirm](https://raw.githubusercontent.com/SecondBrainPlanner/SecondBrain/main/.github/screenshots/settingsscreen.png) | ![Aufgabe mit Erinnerung](https://raw.githubusercontent.com/SecondBrainPlanner/SecondBrain/main/.github/screenshots/taskwithreminder.png) |
 |:---:|:---:|:---:|:---:|
 | Beispielaufgabe | Filter Bildschirm | Einstellungen Bildschirm | Aufgabe mit Erinnerung |
+
+## UML-Diagramm
+![Klassendiagramm](https://raw.githubusercontent.com/SecondBrainPlanner/SecondBrain/main/uml_diagram.png)
