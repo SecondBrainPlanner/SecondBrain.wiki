@@ -1,5 +1,12 @@
 Willkommen im SecondBrain Wiki!
 
+## Anforderungen (zum Nutzen)
+- Android 11
+
+## Anforderungen (zur Entwicklung)
+- Android Studio (bevorzugt Iguana oder Koala)
+- JDK 17
+
 ## Screenshots
 | ![Aufgaben hinzufügen Bildschirm](https://raw.githubusercontent.com/SecondBrainPlanner/SecondBrain/main/.github/screenshots/addnewtask.png) | ![Abgeschlossene Aufgaben Bildschirm](https://raw.githubusercontent.com/SecondBrainPlanner/SecondBrain/main/.github/screenshots/completedtaskscreen.png) | ![Standard Startbildschirm](https://raw.githubusercontent.com/SecondBrainPlanner/SecondBrain/main/.github/screenshots/defaultstartscreen.png) | ![Aufgabe bearbeiten Bildschirm](https://raw.githubusercontent.com/SecondBrainPlanner/SecondBrain/main/.github/screenshots/edittaskscreen.png) |
 |:---:|:---:|:---:|:---:|
