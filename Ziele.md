@@ -22,7 +22,7 @@
 ### Optionale Weiterentwicklungen und Verbesserungen
 
 - Aufgaben können eine Uhrzeit haben✔
-- Datenbank kann importiert und exportiert werden✔
+- Datenbank kann als CSV-Datei importiert und exportiert werden✔
 - App kann komplett zurückgesetzt werden✔
 - Prioritäten und Kategorien❌
 - Möglichkeit, Aufgaben nach Priorität und Kategorie zu sortieren❌
