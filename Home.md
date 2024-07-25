@@ -1,7 +1,7 @@
 Willkommen im SecondBrain Wiki!
 
 ## Anforderungen (zum Nutzen)
-- Android 11
+- Android 11 oder neuer
 
 ## Anforderungen (zur Entwicklung)
 - Android Studio (bevorzugt Iguana oder Koala)
